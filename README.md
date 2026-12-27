@@ -2,8 +2,6 @@
 
 Free macOS tools by **NEXUS** — simple, clean, and made for everyday use.
 
-Made with ❤️ by **NEXUS**
-
 ---
 
 ## YouTube Downloader
