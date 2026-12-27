@@ -22,7 +22,7 @@ Download YouTube videos and audio in one click, right from Chrome.
   <img src="assets/installer.png" width="520" alt="YouTube Downloader installer">
 </p>
 
-**[⬇ Download YouTube Downloader (.dmg)](https://github.com/pxzeven/nexus-tools/releases/latest)**
+**[⬇ Download YouTube Downloader (.dmg)](https://github.com/pxzeven/nexus-tools/releases/latest/download/YouTube-Downloader-MacOS.dmg)**
 
 ## Flow Unlock
 
@@ -36,7 +36,7 @@ Open Google Flow in unsupported regions — automatically, every time.
 - Keeps your selected Google account (Pro account switching works)
 - One toggle. Nothing to configure.
 
-**[⬇ Download Flow Unlock (.dmg)](https://github.com/pxzeven/nexus-tools/releases/latest)**
+**[⬇ Download Flow Unlock (.dmg)](https://github.com/pxzeven/nexus-tools/releases/latest/download/Flow-Unlock-MacOS.dmg)**
 
 ---
 
